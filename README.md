@@ -16,6 +16,18 @@ The desk does not grade work, set homework, or write to families. There is no ch
 
 Website: https://imrandev.bd
 
+## Features
+
+- **Syllabus.** A course, a room, a note, and an owner.
+- **Topics.** A title, a due date, and a short detail on each row.
+- **NEXT_DUE.** Files the soonest date that is today or later.
+- **dueEnabled.** When off, the job does not rewrite the filed topic.
+- **Highlighted row.** One row shows the filed topic on paper or night grid.
+- **Lists and calendar.** Every topic, filed rows, skipped past dates, and a month grid of due dates.
+- **CSV.** Topics, standings, and the filed name export together.
+- **Office.** ADMIN, STAFF, and USER. Staff cannot edit roles or delete accounts. Journal, contact, pricing, audit log, and 
+pm run jobs.
+
 ## Run
 
 ```bash
